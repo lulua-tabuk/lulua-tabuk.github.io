@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lulua-tabuk.github.io/sitemap.xml
